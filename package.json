@@ -1,0 +1,37 @@
+{
+  "name": "ai-agent-sample",
+  "version": "1.0.0",
+  "description": "VoltAgent sample project",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "voltagent",
+    "agents",
+    "ai",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@voltagent/core": "latest",
+    "@voltagent/libsql": "latest",
+    "@voltagent/logger": "latest",
+    "@voltagent/server-hono": "latest",
+    "ai": "latest",
+    "@ai-sdk/openai": "^2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@voltagent/cli": "latest",
+    "tsx": "^4.19.2",
+    "tsdown": "latest",
+    "typescript": "^5.7.2"
+  }
+}
